@@ -17,7 +17,7 @@ navLinks.forEach(link => {
 });
 
 //Initialize swiper
-const swiper = new Swiper('.slider-wrappe', {
+const swiper = new Swiper('.slider-wrapper', {
     loop: true,
     grabCursor: true,
     spaceBetween: 25,
